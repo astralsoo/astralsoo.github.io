@@ -19,6 +19,7 @@ function About() {
   const underlineRef01 = useRef(null)
   const underlineRef02 = useRef(null)
   const underlineRef03 = useRef(null)
+  const underlineRef04 = useRef(null)
 
   useGSAP( () => {
     gsap.fromTo(aboutRef.current, {
@@ -54,7 +55,15 @@ function About() {
       },
     })
     gsap.to(underlineRef03.current, {
-      animation: 'underlineAni 2s 1s both alternate',
+      animation: 'underlineAni 1s 2s both alternate',
+      scrollTrigger: {
+        trigger: '.career',
+        start: 'top 60%', 
+        toggleActions: "play none none none",
+      },
+    })
+    gsap.to(underlineRef04.current, {
+      animation: 'underlineAni 1s 3s both alternate',
       scrollTrigger: {
         trigger: '.career',
         start: 'top 60%', 
@@ -82,7 +91,7 @@ function About() {
         </div>
         <div className='txt-box'>
           <h2>
-            5년차 퍼블리셔 && <br/>주니어 프론트엔드 개발자 <br/>임수민입니다😗
+            6년차 퍼블리셔 && <br/>주니어 프론트엔드 개발자 <br/>임수민입니다😗
           </h2>
           <div className='career'>
             <h3>Career</h3>
@@ -96,8 +105,12 @@ function About() {
                 <p className='txt-underline'>(주)리테일앤인사이트 <span>IT부서 STP팀 대리</span><span className='line' ref={underlineRef02}></span></p>
               </li>
               <li>
-                <p>2025. 11 ~</p>
+                <p>2025. 11 ~ 2026. 04</p>
                 <p className='txt-underline'>(주)토마토시스템 <span>UI/UX사업부 주임</span><span className='line' ref={underlineRef03}></span></p>
+              </li>
+              <li>
+                <p>2026. 05 ~ </p>
+                <p className='txt-underline'>(주)티비테크애드 <span>IT개발팀 책임매니저</span><span className='line' ref={underlineRef04}></span></p>
               </li>
             </ul>
           </div>
@@ -107,15 +120,16 @@ function About() {
               <SkillList classNm="nice" icon={<FontAwesomeIcon icon={faHtml5} />} txt={'HTML'}></SkillList>
               <SkillList classNm="nice" icon={<FontAwesomeIcon icon={faCss3Alt} />} txt={'CSS'}></SkillList>
               <SkillList classNm="nice" icon={<FontAwesomeIcon icon={faSquareJs} />} txt={'Javascript'}></SkillList>
+              <SkillList classNm="soso" icon={<img src='/images/ico-typescript.svg' alt='typescript'></img>} txt={'TypeScript'}></SkillList>
               <SkillList classNm="nice" icon={<img src='/images/ico-jquery.svg' alt='jquery'></img>} txt={'Jquery'}></SkillList>
-              <SkillList classNm="good" icon={<FontAwesomeIcon icon={faReact} />} txt={'React'}></SkillList>
+              <SkillList classNm="nice" icon={<FontAwesomeIcon icon={faReact} />} txt={'React'}></SkillList>
               <SkillList classNm="soso" icon={<FontAwesomeIcon icon={faVuejs} />} txt={'Vue'}></SkillList>
+              <SkillList classNm="good" icon={<img src='/images/ico-nextjs.svg' alt='nextjs'></img>} txt={'NextJs'}></SkillList>
               <SkillList classNm="good" icon={<img src='/images/ico-django.svg' alt='django'></img>} txt={'Django'}></SkillList>
-              <SkillList classNm="soso" icon={<FontAwesomeIcon icon={faNodeJs} />} txt={'NodeJs'}></SkillList>
-              <SkillList classNm="soso" icon={<img src='/images/ico-gsap.svg' alt='gsap'></img>} txt={'GSAP'}></SkillList>
+              <SkillList classNm="good" icon={<img src='/images/ico-gsap.svg' alt='gsap'></img>} txt={'GSAP'}></SkillList>
               <SkillList classNm="good" icon={<FontAwesomeIcon icon={faSquareFigma} />} txt={'Figma'}></SkillList>      
               <SkillList classNm="good" icon={<FontAwesomeIcon icon={faGitAlt} />} txt={'Git'}></SkillList>
-              <SkillList classNm="good" icon={<FontAwesomeIcon icon={faGithub} />} txt={'Github'}></SkillList>
+              {/* <SkillList classNm="good" icon={<FontAwesomeIcon icon={faGithub} />} txt={'Github'}></SkillList> */}
               {/* <SkillList classNm="soso" icon={<img src='/images/ico-photoshop.svg' alt='photoshop'></img>} txt={'Photoshop'}></SkillList> */}
             </ul>
           </div>
