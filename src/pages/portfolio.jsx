@@ -5,7 +5,7 @@ import gsap from 'gsap'
 import { useGSAP } from "@gsap/react"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faClose, faLink } from "@fortawesome/free-solid-svg-icons"
-import { faCss3Alt, faHtml5, faNodeJs, faReact, faSquareJs, faVuejs } from "@fortawesome/free-brands-svg-icons"
+import { faCss3Alt, faHtml5, faNodeJs, faReact, faSquareJs, faVuejs, faSass } from "@fortawesome/free-brands-svg-icons"
 import { Swiper, SwiperSlide } from "swiper/react"
 import { Keyboard, Pagination, Mousewheel, Navigation } from 'swiper/modules'
 import 'swiper/css';
@@ -112,6 +112,15 @@ function Portfolio() {
       x: '66%',
       y: '990px'
     },
+    {
+      x: '78%',
+      y: '1150px'
+    },
+    {
+      x: '30%',
+      y: '50px'
+    }
+  
   ]
   const randomScale = useMemo(() => {
     return dataArr.map(() => ({
@@ -233,12 +242,14 @@ function Portfolio() {
                           data[selectIdx].skill?.map((item, idx) => {
                             if (item == 'html') return <span key={idx} data-title="html"><FontAwesomeIcon icon={faHtml5}/></span>
                             else if (item == 'css') return <span key={idx} data-title="css"><FontAwesomeIcon icon={faCss3Alt}/></span>
+                            else if (item == 'scss') return <span key={idx} data-title="scss"><FontAwesomeIcon icon={faSass}/></span>
                             else if (item == 'js') return <span key={idx} data-title="javascript"><FontAwesomeIcon icon={faSquareJs}/></span>
                             else if (item == 'jquery') return <span key={idx} data-title="jquery"><img src='/images/ico-jquery.svg' alt='jquery'></img></span>
                             else if (item == 'react') return <span key={idx} data-title="react.js"><FontAwesomeIcon icon={faReact}/></span>
                             else if (item == 'vue') return <span key={idx} data-title="vue.js"><FontAwesomeIcon icon={faVuejs}/></span>
                             else if (item == 'nodejs') return <span key={idx} data-title="node.js"><FontAwesomeIcon icon={faNodeJs}/></span>
                             else if (item == 'django') return <span key={idx} data-title="django"><img src='/images/ico-django.svg' alt='django'></img></span>
+                            else if (item == 'next') return <span key={idx} data-title="next.js"><img src='/images/ico-nextjs.svg' alt='next.js'></img></span>
                           })
                         }
                       </p>

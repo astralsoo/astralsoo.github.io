@@ -158,6 +158,26 @@ const data = [
     skill: ['html', 'css', 'js', 'jquery'],
     desc: '리테일앤인사이트의 플랫폼 사업인 토마토 APP의 유지보수 및 고도화 업무에 메인 퍼블리셔로서 참여하였습니다. \n앱의 경우 사용자 편의성이 가장 핵심 가치인 만큼 UI/UX 개편을 분기별로 진행하였고 CS센터나 B2C사업센터와 함께 피드백을 청취하고 더 나은 디벨롭 방향성에 대해 논의하였습니다. \n최근에는 배달 커머스 앱에서 가장 중요한 부분인 내 주변 마트 찾기에 대한 개편 작업을 진행, 퍼블리싱 및 프론트엔드 작업까지 담당하였습니다.',
     link: 'https://play.google.com/store/apps/details?id=kr.co.riproject.tomatoapp&pcampaignid=web_share'
+  },
+  {
+    title: '테슬라 솔라가드 NEO 틴팅 프로모션 홈페이지 구축',
+    thumb: '/images/portfolio/img-thumb17.png',
+    date: '2026.08.03 ~ 2026.09.18',
+    images: ['/images/portfolio/img-thumb18.png', '/images/portfolio/img-thumb19.png', '/images/portfolio/img-thumb20.png', '/images/portfolio/img-thumb21.png', '/images/portfolio/img-thumb22.png', '/images/portfolio/img-thumb23.png'],
+    work: ['퍼블리싱 100%', '프론트엔드 80%'],
+    skill: ['html', 'scss', 'js', 'jquery'],
+    desc: '테슬라 차량용 틴팅 프로모션 홈페이지 구축 프로젝트입니다. 타임리프 기반이므로 바닐라JS와 jQuery를 사용하였습니다. \n메인 화면은 GSAP 라이브러리를 이용하여 스크롤에 따른 부드러운 애니메이션 효과를 주고 있고, 각 페이지에도 컴팩트한 효과를 주어 사용자 경험을 높였습니다. \n차종, 상품 선택 후 구매하는 페이지에서는 API로 차종별 상품 가격 렌더링부터 주문 정보 저장까지 프론트 작업을 진행하였으며, 이벤트 페이지에서도 API를 이용하여 게시판 개발 작업을 진행하였습니다. \n반응형으로 제작되어 다양한 뷰포트에 최적화 되어있습니다.',
+    link: 'https://tesla.solargard.tritco.co.kr'
+  },
+  {
+    title: '테슬라 솔라가드 NEO 틴팅 프로모션 관리자 페이지 구축',
+    thumb: '/images/portfolio/img-thumb24.png',
+    date: '2026.08.03 ~ 2026.09.18',
+    images: ['/images/portfolio/img-thumb25.png', '/images/portfolio/img-thumb26.png', '/images/portfolio/img-thumb27.png', '/images/portfolio/img-thumb28.png', '/images/portfolio/img-thumb29.png'],
+    work: ['퍼블리싱 100%', '프론트엔드 100%'],
+    skill: ['html', 'scss', 'react', 'next'],
+    desc: '테슬라 틴팅 프로모션 홈페이지의 백오피스인 관리자 페이지를 구축하였습니다. 백엔드 개발자가 Express와 JQuery로 초기 구축한 것을 React, Next.js로 재구축하였으며, 상태관리에 Zustand를 사용하였습니다. \n계정 관리 기능에서 사용자 권한 및 비밀번호 관리, 게시판 관리 기능에서 TinyMCE 에디터를 적용한 게시글 등록, 수정, 삭제 및 파일 업로드 기능을 구현하였습니다. \n또한 핵심 기능인 주문 관리 기능에서 주문 상세 확인, 주문 취소, 차대번호와 출고일 수정 등의 주문 관련 프론트엔드 개발을 전부 수행하였습니다. \n컴포넌트 공통화로 레이아웃 및 기능 요소의 재사용성을 높였으며, 다른 개발자도 쉽게 유지보수 할 수 있도록 컴포넌트 샘플 페이지도 별도 제작하였습니다.',
+    link: '내부 백오피스 프로그램으로 외부에서 접속할 수 없습니다.'
   }
 ]
 
